@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BikeRental.Domain", "BikeRental.Domain\BikeRental.Domain.csproj", "{DDDDCD36-2A6D-4E1A-A7B6-190D4CBA48B2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BikeRental.Application", "BikeRental.Application\BikeRental.Application.csproj", "{2BBDB60B-6705-4A60-9FA2-2BA7E6F6C223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BikeRental.Infrastructure", "BikeRental.Infrastructure\BikeRental.Infrastructure.csproj", "{407393F0-7691-4CBB-9B07-1DFE472709C8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BikeRental.API", "BikeRental.API\BikeRental.API.csproj", "{ADE1D67A-9125-4C81-8A4C-00DA73E536BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BikeRental.Tests", "BikeRental.Tests\BikeRental.Tests.csproj", "{E0FB9903-71C3-4B06-BD64-6D1390CD7456}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DDDDCD36-2A6D-4E1A-A7B6-190D4CBA48B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDDDCD36-2A6D-4E1A-A7B6-190D4CBA48B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDDDCD36-2A6D-4E1A-A7B6-190D4CBA48B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDDDCD36-2A6D-4E1A-A7B6-190D4CBA48B2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2BBDB60B-6705-4A60-9FA2-2BA7E6F6C223}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BBDB60B-6705-4A60-9FA2-2BA7E6F6C223}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BBDB60B-6705-4A60-9FA2-2BA7E6F6C223}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BBDB60B-6705-4A60-9FA2-2BA7E6F6C223}.Release|Any CPU.Build.0 = Release|Any CPU
+		{407393F0-7691-4CBB-9B07-1DFE472709C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{407393F0-7691-4CBB-9B07-1DFE472709C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{407393F0-7691-4CBB-9B07-1DFE472709C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{407393F0-7691-4CBB-9B07-1DFE472709C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ADE1D67A-9125-4C81-8A4C-00DA73E536BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADE1D67A-9125-4C81-8A4C-00DA73E536BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADE1D67A-9125-4C81-8A4C-00DA73E536BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADE1D67A-9125-4C81-8A4C-00DA73E536BA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E0FB9903-71C3-4B06-BD64-6D1390CD7456}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E0FB9903-71C3-4B06-BD64-6D1390CD7456}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E0FB9903-71C3-4B06-BD64-6D1390CD7456}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E0FB9903-71C3-4B06-BD64-6D1390CD7456}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
