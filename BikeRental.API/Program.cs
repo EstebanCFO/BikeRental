@@ -1,4 +1,5 @@
 using BikeRental.Application.UseCases.RegisterUser;
+using Microsoft.EntityFrameworkCore;
 using BikeRental.Domain.Entities;
 using BikeRental.Domain.Interfaces;
 using BikeRental.Infrastructure.Persistence;
@@ -8,9 +9,11 @@ using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// --- Base de datos (connection string en appsettings.json — nunca hardcodeada) ---
+// --- Base de datos ---
+// Desarrollo local: SQLite (archivo bikerental.db en la carpeta de la API)
+// Producción: cambiar a UseSqlServer con connection string en variables de entorno
 builder.Services.AddDbContext<BikeRentalDbContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+    options.UseSqlite(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 // --- Repositorios ---
 builder.Services.AddScoped<IUserRepository, UserRepository>();

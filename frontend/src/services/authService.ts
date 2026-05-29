@@ -1,6 +1,7 @@
 import type { RegisterRequest, RegisterResponse } from '../types/auth';
 
-const API_BASE_URL = 'http://localhost:5000/api';
+// Ruta relativa — Vite proxy redirige /api → backend .NET
+const API_BASE_URL = '/api';
 
 export async function registerUser(data: RegisterRequest): Promise<RegisterResponse> {
   const response = await fetch(`${API_BASE_URL}/auth/register`, {
